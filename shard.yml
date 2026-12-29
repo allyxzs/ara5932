@@ -1,0 +1,10 @@
+name: ara5932
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Fairs & Selling the Harvest Chronicler — Diary of sales at the fair and at the gate (ARA 5932, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5932:
+    main: src/main.cr
