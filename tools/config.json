@@ -1,0 +1,33 @@
+{
+ "n": 5932,
+ "name": "Fairs & Selling the Harvest Chronicler",
+ "function": "Diary of sales at the fair and at the gate",
+ "palette": "#caffbf",
+ "layout": "field",
+ "port": 59320,
+ "defaults": [
+  36.0,
+  9.0,
+  3.0,
+  7.0
+ ],
+ "result": [
+  27.0,
+  3.86,
+  30.0,
+  25.0
+ ],
+ "inputs": [
+  "Field events to record (fair and sales tasks)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M22 46 l8-24 h60 l8 24 M22 46 a10 10 0 0 0 20 0 a10 10 0 0 0 18 0 a10 10 0 0 0 18 0 a10 10 0 0 0 20 0 M30 62 v38 M90 62 v38 M30 82 h60\" fill=\"none\" stroke=\"#caffbf\" stroke-width=\"6\" stroke-linejoin=\"round\"/></svg>"
+}
